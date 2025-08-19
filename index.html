@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculateur de Marge Bénéficiaire</title>
+</head>
+<body>
+  <div class="container">
+    <h2>Calculateur de Marge</h2>
+    <input type="number" id="cout" placeholder="Coût de production (FCFA)">
+    <input type="number" id="prix" placeholder="Prix de vente (FCFA)">
+    <button onclick="afficherMarge()">Calculer</button>
+    <p id="resultat"></p>
+  </div>
+
+  <script>
+    // Fonction de calcul de marge
+    function calculerMarge(cout, prixVente) {
+      return prixVente - cout;
+    }
+
+    // Fonction d'affichage dynamique
+    function afficherMarge() {
+      const cout = parseFloat(document.getElementById("cout").value);
+      const prix = parseFloat(document.getElementById("prix").value);
+      const resultat = document.getElementById("resultat");
+
+      if (isNaN(cout) || isNaN(prix)) {
+        resultat.textContent = "Veuillez saisir des valeurs valides.";
+        resultat.style.color = "red";
+        return;
+      }
+
+      const marge = calculerMarge(cout, prix);
+      let message = "";
+
+      if (marge > 0) {
+        message = `Marge: ${marge} FCFA. Votre activité est rentable ✅`;
+        resultat.style.color = "green";
+      } else if (marge === 0) {
+        message = `Marge: ${marge} FCFA. Votre activité est à l’équilibre ⚖️`;
+        resultat.style.color = "blue";
+      } else {
+        message = `Marge: ${marge} FCFA. Attention, vous êtes en perte ❌`;
+        resultat.style.color = "red";
+      }
+
+      resultat.textContent = message;
+    }
+  </script>
+</body>
+</html>
