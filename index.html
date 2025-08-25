@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
   <title>Calculateur de Marge Bénéficiaire</title>
 </head>
 <body>
@@ -36,13 +37,13 @@
       let message = "";
 
       if (marge > 0) {
-        message = `Marge: ${marge} FCFA. Votre activité est rentable ✅`;
+        message = `Marge: ${marge} FCFA. Votre activité est rentable`;
         resultat.style.color = "green";
       } else if (marge === 0) {
-        message = `Marge: ${marge} FCFA. Votre activité est à l’équilibre ⚖️`;
+        message = `Marge: ${marge} FCFA. Votre activité est à l’équilibre`;
         resultat.style.color = "blue";
       } else {
-        message = `Marge: ${marge} FCFA. Attention, vous êtes en perte ❌`;
+        message = `Marge: ${marge} FCFA. Attention, vous êtes en perte`;
         resultat.style.color = "red";
       }
 
