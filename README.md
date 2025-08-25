@@ -11,11 +11,16 @@ Quelles conditions pourraient être testées pour afficher un message différent
 rendre l’outil plus intuitif et utile pour l’agriculteur, il est important d’afficher un message personnalisé en fonction du résultat du calcul de la marge bénéficiaire. Trois situations principales peuvent être testées :
 
 Marge positive : si le résultat du calcul est supérieur à zéro, cela signifie que l’activité est rentable. Le message affiché pourrait être : « Votre activité est rentable ».
-<img width="631" height="274" alt="Capture d’écran du 2025-08-19 09-24-26" src="https://github.com/user-attachments/assets/64cab095-5d0b-463e-bd8e-91d4357384c8" />
+<img width="774" height="577" alt="Capture d’écran du 2025-08-25 14-55-41" src="https://github.com/user-attachments/assets/60d23c7b-d385-4d52-94cd-eb086d8ffa77" />
+
 
 
 Marge nulle : si le résultat est exactement égal à zéro, cela indique que l’activité est à l’équilibre, sans perte ni bénéfice. Le message affiché pourrait être : « Votre activité est à l’équilibre ».
-<img width="631" height="274" alt="Capture d’écran du 2025-08-19 09-24-47" src="https://github.com/user-attachments/assets/06f34192-fd91-4157-a4b0-a27a0d4aae8f" />
+<img width="774" height="577" alt="Capture d’écran du 2025-08-25 14-55-30" src="https://github.com/user-attachments/assets/864aa599-0137-439e-b764-93b00e182412" />
+Marge en perte : si le resultat du calcul est infereieur à Zero, cela signifie que l'activité est en perte. le message affiché pourrait être : "Attention, vous êtes en perte".
+<img width="774" height="577" alt="Capture d’écran du 2025-08-25 14-55-54" src="https://github.com/user-attachments/assets/b19c3bde-0e66-47b6-8fb3-5c0f1f5341c3" />
+
+
 
 
 Marge négative : si le résultat est inférieur à zéro, cela signifie que l’agriculteur est en perte. Le message affiché pourrait être : « Attention, vous êtes en perte ».
