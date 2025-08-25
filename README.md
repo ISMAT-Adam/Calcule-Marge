@@ -17,14 +17,13 @@ Marge positive : si le résultat du calcul est supérieur à zéro, cela signifi
 
 Marge nulle : si le résultat est exactement égal à zéro, cela indique que l’activité est à l’équilibre, sans perte ni bénéfice. Le message affiché pourrait être : « Votre activité est à l’équilibre ».
 <img width="774" height="577" alt="Capture d’écran du 2025-08-25 14-55-30" src="https://github.com/user-attachments/assets/864aa599-0137-439e-b764-93b00e182412" />
-Marge en perte : si le resultat du calcul est infereieur à Zero, cela signifie que l'activité est en perte. le message affiché pourrait être : "Attention, vous êtes en perte".
-<img width="774" height="577" alt="Capture d’écran du 2025-08-25 14-55-54" src="https://github.com/user-attachments/assets/b19c3bde-0e66-47b6-8fb3-5c0f1f5341c3" />
 
 
 
 
 Marge négative : si le résultat est inférieur à zéro, cela signifie que l’agriculteur est en perte. Le message affiché pourrait être : « Attention, vous êtes en perte ».
-<img width="631" height="274" alt="Capture d’écran du 2025-08-19 09-25-08" src="https://github.com/user-attachments/assets/70282aae-bbf5-405d-99a0-6aee5a47139e" />
+<img width="774" height="577" alt="Capture d’écran du 2025-08-25 14-55-54" src="https://github.com/user-attachments/assets/33644b87-ed7a-49ab-9666-da2e86fc078c" />
+
 
 
 Ce traitement conditionnel améliore l’expérience utilisateur en donnant une interprétation claire et immédiate du résultat, plutôt que de se limiter à un simple chiffre.
